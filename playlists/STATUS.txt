@@ -1,5 +1,5 @@
-Última atualização (UTC): 2026-12-21T15:26:40.292911+00:00
-Duração: 72.8s
+Última atualização (UTC): 2026-12-22T00:38:15.037651+00:00
+Duração: 73.3s
 
 == Canais ao vivo (playlists/canais_ao_vivo.m3u8 + canais_ao_vivo_epg.xml) ==
 Canais na playlist (entradas): 0
