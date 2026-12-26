@@ -1,5 +1,5 @@
-Última atualização (UTC): 2026-12-25T23:00:01.626544+00:00
-Duração: 194.8s
+Última atualização (UTC): 2026-12-26T05:57:49.103904+00:00
+Duração: 189.4s
 
 == Canais ao vivo (playlists/canais_ao_vivo.m3u8 + canais_ao_vivo_epg.xml) ==
 Canais na playlist (entradas): 2193
@@ -8,7 +8,7 @@ Canais com EPG casado: 91
   (dos quais herdados de uma variação de qualidade irmã: 0)
 Canais sem EPG disponível: 4
 Canais no arquivo XMLTV final: 91
-Programas no arquivo XMLTV final: 14144
+Programas no arquivo XMLTV final: 14147
   Fontes puladas por parecerem mortas: IPTV-Brazuka.m3u
 
 == Filmes e Séries (playlists/filmes_e_series*.m3u8) ==
