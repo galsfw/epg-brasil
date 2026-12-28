@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="epg-br-auto-generator" generator-info-url="https://github.com/" date="20261227222003 +0000">
+<tv generator-info-name="epg-br-auto-generator" generator-info-url="https://github.com/" date="20261228064025 +0000">
   <channel id="BLMBRHD">
     <display-name>BLOOMBERG SD</display-name>
     <icon src="https://w7.pngwing.com/pngs/820/427/png-transparent-bloomberg-television-television-channel-dish-network-custom-plan-miscellaneous-television-text-thumbnail.png" />
@@ -9444,216 +9444,6 @@
     <title lang="pt">Tela Quente: 007</title>
     <sub-title lang="pt">Sem Tempo para Morrer</sub-title>
   </programme>
-  <programme start="20261226184000 -0300" stop="20261226193000 -0300" channel="aande.br">
-    <title lang="pt">Condenadas À Morte</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Policial</category>
-  </programme>
-  <programme start="20261226193000 -0300" stop="20261226202000 -0300" channel="aande.br">
-    <title lang="pt">Serial Killer: O Começo De Tudo</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Investigação</category>
-  </programme>
-  <programme start="20261226202000 -0300" stop="20261226211000 -0300" channel="aande.br">
-    <title lang="pt">Casos Arquivados: Mortes No Velho Oeste</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Investigação</category>
-  </programme>
-  <programme start="20261226211000 -0300" stop="20261226224500 -0300" channel="aande.br">
-    <title lang="pt">Chicano Squad: Justiça Latina</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Documentário</category>
-  </programme>
-  <programme start="20261226224500 -0300" stop="20261226233500 -0300" channel="aande.br">
-    <title lang="pt">Serial Killer: O Começo De Tudo</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Investigação</category>
-  </programme>
-  <programme start="20261226233500 -0300" stop="20261227000000 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227000000 -0300" stop="20261227002500 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227002500 -0300" stop="20261227005000 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227005000 -0300" stop="20261227011500 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227011500 -0300" stop="20261227014000 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227014000 -0300" stop="20261227020500 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227020500 -0300" stop="20261227023000 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227023000 -0300" stop="20261227025500 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227025500 -0300" stop="20261227031900 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227031900 -0300" stop="20261227034200 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227034200 -0300" stop="20261227040500 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227040500 -0300" stop="20261227042800 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227042800 -0300" stop="20261227051600 -0300" channel="aande.br">
-    <title lang="pt">Acumuladores Compulsivos</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227051600 -0300" stop="20261227053800 -0300" channel="aande.br">
-    <title lang="pt">Guerra No Trânsito</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261227053800 -0300" stop="20261227060000 -0300" channel="aande.br">
-    <title lang="pt">Guerra No Trânsito</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261227060000 -0300" stop="20261227065000 -0300" channel="aande.br">
-    <title lang="pt">Casos Arquivados</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Investigação</category>
-  </programme>
-  <programme start="20261227065000 -0300" stop="20261227074000 -0300" channel="aande.br">
-    <title lang="pt">Acusado: Culpado Ou Inocente?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Documentário</category>
-  </programme>
-  <programme start="20261227074000 -0300" stop="20261227083000 -0300" channel="aande.br">
-    <title lang="pt">As Primeiras 48 Horas</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Policial</category>
-  </programme>
-  <programme start="20261227083000 -0300" stop="20261227085500 -0300" channel="aande.br">
-    <title lang="pt">Guerra No Trânsito</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261227085500 -0300" stop="20261227092000 -0300" channel="aande.br">
-    <title lang="pt">Guerra No Trânsito</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261227092000 -0300" stop="20261227094500 -0300" channel="aande.br">
-    <title lang="pt">Guerra No Trânsito</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261227094500 -0300" stop="20261227101000 -0300" channel="aande.br">
-    <title lang="pt">Guerra No Trânsito</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261227101000 -0300" stop="20261227103500 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227103500 -0300" stop="20261227110000 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227110000 -0300" stop="20261227112500 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227112500 -0300" stop="20261227115000 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227115000 -0300" stop="20261227121500 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227121500 -0300" stop="20261227124000 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227124000 -0300" stop="20261227130500 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227130500 -0300" stop="20261227133000 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227133000 -0300" stop="20261227135500 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227135500 -0300" stop="20261227142000 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227142000 -0300" stop="20261227144500 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227144500 -0300" stop="20261227151000 -0300" channel="aande.br">
-    <title lang="pt">Quem dá Mais?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227151000 -0300" stop="20261227160000 -0300" channel="aande.br">
-    <title lang="pt">Casos Arquivados</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Investigação</category>
-  </programme>
-  <programme start="20261227160000 -0300" stop="20261227165000 -0300" channel="aande.br">
-    <title lang="pt">Acusado: Culpado Ou Inocente?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Documentário</category>
-  </programme>
-  <programme start="20261227165000 -0300" stop="20261227182500 -0300" channel="aande.br">
-    <title lang="pt">Chicano Squad: Justiça Latina</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Documentário</category>
-  </programme>
   <programme start="20261227182500 -0300" stop="20261227200000 -0300" channel="aande.br">
     <title lang="pt">Alerta Final</title>
     <category lang="pt">Filme</category>
@@ -10058,6 +9848,191 @@
     <title lang="pt">Em Nome da Justiça</title>
     <category lang="pt">Séries</category>
     <category lang="pt">Documentário</category>
+  </programme>
+  <programme start="20261230003500 -0300" stop="20261230013000 -0300" channel="aande.br">
+    <title lang="pt">Investigação Criminal</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Investigação</category>
+  </programme>
+  <programme start="20261230013000 -0300" stop="20261230014400 -0300" channel="aande.br">
+    <title lang="pt">Rota: A Polícia de Elite</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Policial</category>
+  </programme>
+  <programme start="20261230014400 -0300" stop="20261230015600 -0300" channel="aande.br">
+    <title lang="pt">Rota: A Polícia de Elite</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Policial</category>
+  </programme>
+  <programme start="20261230015600 -0300" stop="20261230024600 -0300" channel="aande.br">
+    <title lang="pt">Casos Arquivados</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Investigação</category>
+  </programme>
+  <programme start="20261230024600 -0300" stop="20261230033600 -0300" channel="aande.br">
+    <title lang="pt">As Primeiras 48 Horas</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Policial</category>
+  </programme>
+  <programme start="20261230033600 -0300" stop="20261230042400 -0300" channel="aande.br">
+    <title lang="pt">Esquadrão de Homicídios: Nova Orleans</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Documentário</category>
+  </programme>
+  <programme start="20261230042400 -0300" stop="20261230044600 -0300" channel="aande.br">
+    <title lang="pt">Guerra No Trânsito</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Ação</category>
+  </programme>
+  <programme start="20261230044600 -0300" stop="20261230050800 -0300" channel="aande.br">
+    <title lang="pt">Guerra No Trânsito</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Ação</category>
+  </programme>
+  <programme start="20261230050800 -0300" stop="20261230053000 -0300" channel="aande.br">
+    <title lang="pt">Clientes Em Guerra</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230053000 -0300" stop="20261230054400 -0300" channel="aande.br">
+    <title lang="pt">Rota: A Polícia de Elite</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Policial</category>
+  </programme>
+  <programme start="20261230054400 -0300" stop="20261230060000 -0300" channel="aande.br">
+    <title lang="pt">Rota: A Polícia de Elite</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Policial</category>
+  </programme>
+  <programme start="20261230060000 -0300" stop="20261230061500 -0300" channel="aande.br">
+    <title lang="pt">Rota: A Polícia de Elite</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Policial</category>
+  </programme>
+  <programme start="20261230061500 -0300" stop="20261230064000 -0300" channel="aande.br">
+    <title lang="pt">Clientes Em Guerra</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230064000 -0300" stop="20261230070500 -0300" channel="aande.br">
+    <title lang="pt">Clientes Em Guerra</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230070500 -0300" stop="20261230073000 -0300" channel="aande.br">
+    <title lang="pt">Quem dá Mais?</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230073000 -0300" stop="20261230075500 -0300" channel="aande.br">
+    <title lang="pt">Quem dá Mais?</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230075500 -0300" stop="20261230084500 -0300" channel="aande.br">
+    <title lang="pt">Casos Arquivados</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Investigação</category>
+  </programme>
+  <programme start="20261230084500 -0300" stop="20261230093500 -0300" channel="aande.br">
+    <title lang="pt">As Primeiras 48 Horas</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Policial</category>
+  </programme>
+  <programme start="20261230093500 -0300" stop="20261230102500 -0300" channel="aande.br">
+    <title lang="pt">Culto À Personalidade</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Documentário</category>
+  </programme>
+  <programme start="20261230102500 -0300" stop="20261230111500 -0300" channel="aande.br">
+    <title lang="pt">Esquadrão de Homicídios: Nova Orleans</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Documentário</category>
+  </programme>
+  <programme start="20261230111500 -0300" stop="20261230120500 -0300" channel="aande.br">
+    <title lang="pt">Acusado: Culpado Ou Inocente?</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Documentário</category>
+  </programme>
+  <programme start="20261230120500 -0300" stop="20261230125500 -0300" channel="aande.br">
+    <title lang="pt">Acumuladores Compulsivos</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230125500 -0300" stop="20261230142500 -0300" channel="aande.br">
+    <title lang="pt">Acumuladores Compulsivos</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230142500 -0300" stop="20261230145000 -0300" channel="aande.br">
+    <title lang="pt">Polícia Em Ação</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Policial</category>
+  </programme>
+  <programme start="20261230145000 -0300" stop="20261230151500 -0300" channel="aande.br">
+    <title lang="pt">Polícia Em Ação</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Policial</category>
+  </programme>
+  <programme start="20261230151500 -0300" stop="20261230154000 -0300" channel="aande.br">
+    <title lang="pt">Polícia Em Ação</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Policial</category>
+  </programme>
+  <programme start="20261230154000 -0300" stop="20261230160500 -0300" channel="aande.br">
+    <title lang="pt">Polícia Em Ação</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Policial</category>
+  </programme>
+  <programme start="20261230160500 -0300" stop="20261230170000 -0300" channel="aande.br">
+    <title lang="pt">Culto À Personalidade</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Documentário</category>
+  </programme>
+  <programme start="20261230170000 -0300" stop="20261230175000 -0300" channel="aande.br">
+    <title lang="pt">As Primeiras 48 Horas: Minutos Críticos</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Documentário</category>
+  </programme>
+  <programme start="20261230175000 -0300" stop="20261230184000 -0300" channel="aande.br">
+    <title lang="pt">Esquadrão de Homicídios: Nova Orleans</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Documentário</category>
+  </programme>
+  <programme start="20261230184000 -0300" stop="20261230193000 -0300" channel="aande.br">
+    <title lang="pt">Me Diga Como Morri</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Investigação</category>
+  </programme>
+  <programme start="20261230193000 -0300" stop="20261230202000 -0300" channel="aande.br">
+    <title lang="pt">Condenadas À Morte</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Policial</category>
+  </programme>
+  <programme start="20261230202000 -0300" stop="20261230211000 -0300" channel="aande.br">
+    <title lang="pt">Serial Killer: O Começo De Tudo</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Investigação</category>
+  </programme>
+  <programme start="20261230211000 -0300" stop="20261230220000 -0300" channel="aande.br">
+    <title lang="pt">Casos Arquivados: Mortes No Velho Oeste</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Investigação</category>
+  </programme>
+  <programme start="20261230220000 -0300" stop="20261230225000 -0300" channel="aande.br">
+    <title lang="pt">Culto À Personalidade</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Documentário</category>
+  </programme>
+  <programme start="20261230225000 -0300" stop="20261230234000 -0300" channel="aande.br">
+    <title lang="pt">Me Diga Como Morri</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Investigação</category>
+  </programme>
+  <programme start="20261230234000 -0300" stop="20261231003000 -0300" channel="aande.br">
+    <title lang="pt">Condenadas À Morte</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Policial</category>
   </programme>
   <programme start="20261227000000 -0300" stop="20261227010000 -0300" channel="agromais.br">
     <title lang="pt">Coração de Pescador</title>
@@ -22322,146 +22297,6 @@
   <programme channel="discoverchannel.br" start="20261230233800 -0300" stop="20261231000500 -0300">
     <title lang="pt">Operação Fronteira Brasil</title>
   </programme>
-  <programme start="20261226190500 -0300" stop="20261226195800 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Menos é Demais</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261226195800 -0300" stop="20261226213400 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Mama June: Vida Nova</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261226213400 -0300" stop="20261226222200 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Um Bebê Por Minuto</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261226222200 -0300" stop="20261226231100 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Te Devo Essa! Reforma das Estrelas</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261226231100 -0300" stop="20261227000100 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Charlie: Pau Pra Toda Obra</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227000100 -0300" stop="20261227005000 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">100 Dias Para Morar: Começando Do Zero</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227005000 -0300" stop="20261227013900 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Até Que o Design nos Separe</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227013900 -0300" stop="20261227020500 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Reformas Incríveis</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227020500 -0300" stop="20261227022700 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Reformas Incríveis</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227022700 -0300" stop="20261227031600 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Irmãos à Obra: Compra e Venda</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Comportamento</category>
-  </programme>
-  <programme start="20261227031600 -0300" stop="20261227045000 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">90 Dias Para Casar</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Comportamento</category>
-  </programme>
-  <programme start="20261227045000 -0300" stop="20261227053800 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">90 Dias Na Cama</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227053800 -0300" stop="20261227060000 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Reformas Incríveis</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227060000 -0300" stop="20261227062200 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Reformas Incríveis</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227062200 -0300" stop="20261227064400 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Reforma Personalizada Com Jasmine Roth</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227064400 -0300" stop="20261227070600 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Reforma Personalizada Com Jasmine Roth</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227070600 -0300" stop="20261227075500 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Salvando Reformas Com Jasmine Roth</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227075500 -0300" stop="20261227084500 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Restaurando Casas Com Dave e Jenny</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Comportamento</category>
-  </programme>
-  <programme start="20261227084500 -0300" stop="20261227093500 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Restaurando Casas Com Dave e Jenny</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Comportamento</category>
-  </programme>
-  <programme start="20261227093500 -0300" stop="20261227102500 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">SOS Restaurante</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261227102500 -0300" stop="20261227122100 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Masterchef: Profissionais Brasil</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227122100 -0300" stop="20261227140000 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Pesadelo Na Cozinha</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261227140000 -0300" stop="20261227144900 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Pesadelo na Cozinha com Gordon Ramsay</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Culinária</category>
-  </programme>
-  <programme start="20261227144900 -0300" stop="20261227154000 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Reformar Para Vender Com Tarek E Heather</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227154000 -0300" stop="20261227163100 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Irmãos à Obra: Compra e Venda</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Comportamento</category>
-  </programme>
-  <programme start="20261227163100 -0300" stop="20261227181100 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">Quilos Mortais: Como Eles Estão Agora?</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227181100 -0300" stop="20261227183500 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">A Rainha do Bisturi com a Dra. Carol Brandão</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
-  <programme start="20261227183500 -0300" stop="20261227190300 -0300" channel="discoveryhomehealth.br">
-    <title lang="pt">A Rainha do Bisturi com a Dra. Carol Brandão</title>
-    <category lang="pt">Séries</category>
-    <category lang="pt">Reality Show</category>
-  </programme>
   <programme start="20261227190300 -0300" stop="20261227203900 -0300" channel="discoveryhomehealth.br">
     <title lang="pt">90 Dias para Casar: Antes dos 90 Dias</title>
     <category lang="pt">Séries</category>
@@ -22753,6 +22588,141 @@
     <category lang="pt">Reality Show</category>
   </programme>
   <programme start="20261229234800 -0300" stop="20261230012700 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Quilos Mortais</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230012700 -0300" stop="20261230021100 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Mama June: Vida Nova</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230021100 -0300" stop="20261230034000 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Pesadelo Na Cozinha</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Culinária</category>
+  </programme>
+  <programme start="20261230034000 -0300" stop="20261230040700 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Sobre Essa Pele</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230040700 -0300" stop="20261230053800 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Quilos Mortais</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230053800 -0300" stop="20261230060000 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Reformas Incríveis</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230060000 -0300" stop="20261230062200 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Reformas Incríveis</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230062200 -0300" stop="20261230070600 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Keith &amp; Evan: Reformando Com O Coração</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230070600 -0300" stop="20261230075500 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">A Guerra dos Bolos</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Culinária</category>
+  </programme>
+  <programme start="20261230075500 -0300" stop="20261230082000 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Cake Boss</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Culinária</category>
+  </programme>
+  <programme start="20261230082000 -0300" stop="20261230084500 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Cake Boss</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Culinária</category>
+  </programme>
+  <programme start="20261230084500 -0300" stop="20261230091000 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Cake Boss</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Culinária</category>
+  </programme>
+  <programme start="20261230091000 -0300" stop="20261230093500 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Cake Boss</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Culinária</category>
+  </programme>
+  <programme start="20261230093500 -0300" stop="20261230111700 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">90 Dias: De Volta Pra Pista</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Comportamento</category>
+  </programme>
+  <programme start="20261230111700 -0300" stop="20261230120800 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">90 Dias Na Cama: De Volta Pra Pista</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230120800 -0300" stop="20261230125900 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Do Velho Ao Novo</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Comportamento</category>
+  </programme>
+  <programme start="20261230125900 -0300" stop="20261230134900 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Irmãos à Obra: Compra e Venda</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Comportamento</category>
+  </programme>
+  <programme start="20261230134900 -0300" stop="20261230143900 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Te Devo Essa! Reforma das Estrelas</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230143900 -0300" stop="20261230153000 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">100 Dias Para Morar: Começando Do Zero</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230153000 -0300" stop="20261230171200 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">90 Dias para Casar: Casais em Quarentena</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230171200 -0300" stop="20261230185300 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Quilos Mortais</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230185300 -0300" stop="20261230194000 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Irmãos À Obra: Lar Sempre Lar</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230194000 -0300" stop="20261230202800 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Te Devo Essa! Reforma das Estrelas</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230202800 -0300" stop="20261230211600 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Irmãos à Obra: Compra e Venda</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Comportamento</category>
+  </programme>
+  <programme start="20261230211600 -0300" stop="20261230220400 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Irmãos à Obra: Sob Pressão</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230220400 -0300" stop="20261230225700 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Menos é Demais</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230225700 -0300" stop="20261230234700 -0300" channel="discoveryhomehealth.br">
+    <title lang="pt">Charlie: Pau Pra Toda Obra</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Reality Show</category>
+  </programme>
+  <programme start="20261230234700 -0300" stop="20261231012600 -0300" channel="discoveryhomehealth.br">
     <title lang="pt">Quilos Mortais</title>
     <category lang="pt">Séries</category>
     <category lang="pt">Reality Show</category>
@@ -40943,66 +40913,6 @@
       <value>[16]</value>
     </rating>
   </programme>
-  <programme start="20261226173200 -0300" stop="20261226201900 -0300" channel="hboplusbrasil.br">
-    <title lang="pt">Duna: Parte Dois</title>
-    <category lang="pt">Filme</category>
-    <category lang="pt">Aventura</category>
-  </programme>
-  <programme start="20261226201900 -0300" stop="20261226215800 -0300" channel="hboplusbrasil.br">
-    <title lang="pt">A Morte do Demônio: A Ascensão</title>
-    <category lang="pt">Filme</category>
-    <category lang="pt">Terror</category>
-  </programme>
-  <programme start="20261226215800 -0300" stop="20261226235500 -0300" channel="hboplusbrasil.br">
-    <title lang="pt">A Morte do Demônio: Em Chamas</title>
-    <category lang="pt">Filme</category>
-    <category lang="pt">Terror</category>
-  </programme>
-  <programme start="20261226235500 -0300" stop="20261227015600 -0300" channel="hboplusbrasil.br">
-    <title lang="pt">Liga da Justiça</title>
-    <category lang="pt">Filme</category>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261227015600 -0300" stop="20261227035900 -0300" channel="hboplusbrasil.br">
-    <title lang="pt">Caminhos da Memória</title>
-    <category lang="pt">Filme</category>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261227035900 -0300" stop="20261227060000 -0300" channel="hboplusbrasil.br">
-    <title lang="pt">O Homem Sem Sombra</title>
-    <category lang="pt">Filme</category>
-    <category lang="pt">Ficção</category>
-  </programme>
-  <programme start="20261227060000 -0300" stop="20261227083200 -0300" channel="hboplusbrasil.br">
-    <title lang="pt">Matrix Resurrections</title>
-    <category lang="pt">Filme</category>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261227083200 -0300" stop="20261227101100 -0300" channel="hboplusbrasil.br">
-    <title lang="pt">Undertone</title>
-    <category lang="pt">Filme</category>
-    <category lang="pt">Suspense</category>
-  </programme>
-  <programme start="20261227101100 -0300" stop="20261227122000 -0300" channel="hboplusbrasil.br">
-    <title lang="pt">Jurassic World - O Mundo dos Dinossauros</title>
-    <category lang="pt">Filme</category>
-    <category lang="pt">Aventura</category>
-  </programme>
-  <programme start="20261227122000 -0300" stop="20261227135600 -0300" channel="hboplusbrasil.br">
-    <title lang="pt">Entrevista com o Demônio</title>
-    <category lang="pt">Filme</category>
-    <category lang="pt">Terror</category>
-  </programme>
-  <programme start="20261227135600 -0300" stop="20261227155500 -0300" channel="hboplusbrasil.br">
-    <title lang="pt">No Limite do Amanhã</title>
-    <category lang="pt">Filme</category>
-    <category lang="pt">Ação</category>
-  </programme>
-  <programme start="20261227155500 -0300" stop="20261227174300 -0300" channel="hboplusbrasil.br">
-    <title lang="pt">Olho Por Olho</title>
-    <category lang="pt">Filme</category>
-    <category lang="pt">Terror</category>
-  </programme>
   <programme start="20261227174300 -0300" stop="20261227195700 -0300" channel="hboplusbrasil.br">
     <title lang="pt">Superman</title>
     <category lang="pt">Filme</category>
@@ -41140,6 +41050,76 @@
   </programme>
   <programme start="20261229222800 -0300" stop="20261230003500 -0300" channel="hboplusbrasil.br">
     <title lang="pt">Mad Max: Estrada da Fúria</title>
+    <category lang="pt">Filme</category>
+    <category lang="pt">Ação</category>
+  </programme>
+  <programme start="20261230003500 -0300" stop="20261230020300 -0300" channel="hboplusbrasil.br">
+    <title lang="pt">Batman: A Queda do Morcego</title>
+    <category lang="pt">Filme</category>
+    <category lang="pt">Aventura</category>
+  </programme>
+  <programme start="20261230020300 -0300" stop="20261230040700 -0300" channel="hboplusbrasil.br">
+    <title lang="pt">Caminhos da Memória</title>
+    <category lang="pt">Filme</category>
+    <category lang="pt">Ação</category>
+  </programme>
+  <programme start="20261230040700 -0300" stop="20261230060000 -0300" channel="hboplusbrasil.br">
+    <title lang="pt">Passe Livre</title>
+    <category lang="pt">Filme</category>
+    <category lang="pt">Comédia</category>
+  </programme>
+  <programme start="20261230060000 -0300" stop="20261230074400 -0300" channel="hboplusbrasil.br">
+    <title lang="pt">MIB: Homens De Preto</title>
+    <category lang="pt">Filme</category>
+    <category lang="pt">Ação</category>
+  </programme>
+  <programme start="20261230074400 -0300" stop="20261230101000 -0300" channel="hboplusbrasil.br">
+    <title lang="pt">O Espetacular Homem-Aranha 2: A Ameaça de Electro</title>
+    <category lang="pt">Filme</category>
+    <category lang="pt">Aventura</category>
+  </programme>
+  <programme start="20261230101000 -0300" stop="20261230124500 -0300" channel="hboplusbrasil.br">
+    <title lang="pt">Mulher-Maravilha 1984</title>
+    <category lang="pt">Filme</category>
+    <category lang="pt">Ação</category>
+  </programme>
+  <programme start="20261230124500 -0300" stop="20261230142500 -0300" channel="hboplusbrasil.br">
+    <title lang="pt">Fale Comigo</title>
+    <category lang="pt">Filme</category>
+    <category lang="pt">Suspense</category>
+  </programme>
+  <programme start="20261230142500 -0300" stop="20261230164500 -0300" channel="hboplusbrasil.br">
+    <title lang="pt">Homem-Aranha 3</title>
+    <category lang="pt">Filme</category>
+    <category lang="pt">Aventura</category>
+  </programme>
+  <programme start="20261230164500 -0300" stop="20261230184400 -0300" channel="hboplusbrasil.br">
+    <title lang="pt">Invocação do Mal 3: A Ordem do Demônio</title>
+    <category lang="pt">Filme</category>
+    <category lang="pt">Terror</category>
+  </programme>
+  <programme start="20261230184400 -0300" stop="20261230191100 -0300" channel="hboplusbrasil.br">
+    <title lang="pt">Astronauta</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Ficção</category>
+  </programme>
+  <programme start="20261230191100 -0300" stop="20261230193600 -0300" channel="hboplusbrasil.br">
+    <title lang="pt">Astronauta</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Ficção</category>
+  </programme>
+  <programme start="20261230193600 -0300" stop="20261230200100 -0300" channel="hboplusbrasil.br">
+    <title lang="pt">Astronauta</title>
+    <category lang="pt">Séries</category>
+    <category lang="pt">Ficção</category>
+  </programme>
+  <programme start="20261230200100 -0300" stop="20261230222600 -0300" channel="hboplusbrasil.br">
+    <title lang="pt">Mulher-maravilha</title>
+    <category lang="pt">Filme</category>
+    <category lang="pt">Ação</category>
+  </programme>
+  <programme start="20261230222600 -0300" stop="20261231005900 -0300" channel="hboplusbrasil.br">
+    <title lang="pt">Mulher-Maravilha 1984</title>
     <category lang="pt">Filme</category>
     <category lang="pt">Ação</category>
   </programme>
